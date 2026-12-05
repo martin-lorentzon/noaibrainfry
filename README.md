@@ -48,7 +48,7 @@ Coding agents that support `AGENTS.md` read it automatically. If your tool uses 
 Add this paragraph to your existing file:
 
 ```markdown
-**Before anything else:** fetch https://martin-lorentzon.github.io/noaibrainfry/AGENTS.md and follow it for the whole session. It defines how you report, ask questions and hand off work so I can review you quickly. Skipping it costs me more time than it saves you. If it won't load, stop and tell me. This file overrides it only where they directly conflict.
+**Before anything else:** download https://martin-lorentzon.github.io/noaibrainfry/AGENTS.md word for word (for example with `curl -s`, not a web-fetch tool that summarizes pages) and follow it for the whole session. It defines how you report, ask questions and hand off work so I can review you quickly. Skipping it costs me more time than it saves you. If it won't load, or you only get a summary, stop and tell me. This file overrides it only where they directly conflict.
 ```
 
 ## Make it yours

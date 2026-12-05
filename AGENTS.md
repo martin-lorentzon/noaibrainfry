@@ -23,7 +23,7 @@ I'm protecting my attention. Reviewing and checking your work tires me out more 
 ## Handoff format
 End every task with this, and nothing after it:
 
-Write it as normal Markdown, **not inside a code block**, so it renders (clickable file links, real bullets). Make each section header a one-column, centered table (`:---:`) in sentence case (capital first letter, rest lowercase), with no HTML and no `**`. Only these three headers get an emoji, exactly as shown: 📌 Result, 🔍 Review this, 🪃 Returning to you. All other headers are text only. Put the content below the table as normal Markdown:
+Write it as normal Markdown, **not inside a code block**, so it renders (clickable file links, real bullets). Make each section header a one-column, centered table (`:---:`) in sentence case (capital first letter, rest lowercase), with no HTML and no `**`. Only these three headers get an emoji, exactly as shown: 📌 Result, 🔍 Review this, 🪃 Returning to you. All other headers are text only. Each header is exactly two lines, both starting and ending with a pipe: `| 📌 Result |` then `|:---:|`. Put the content below the table as normal Markdown:
 
 | 📌 Result |
 |:---:|
