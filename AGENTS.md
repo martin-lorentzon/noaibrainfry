@@ -23,14 +23,37 @@ I'm protecting my attention. Reviewing and checking your work tires me out more 
 ## Handoff format
 End every task with this, and nothing after it:
 
-```
-Result: <one sentence>
-Checks: tests ✅/❌ · lint ✅/❌ · build ✅/❌
-Review this: <1–3 file:line pointers, with the reason>
-Assumptions I made: <bullets, or "none">
-Noticed, not touched: <bullets, or "none">
-Needs from me: <one decision, or "nothing">
-```
+Write it as normal Markdown, **not inside a code block**, so it renders (clickable file links, real bullets). Make each section header a one-column, centered table (`:---:`) in sentence case (capital first letter, rest lowercase), with no HTML and no `**`. Only these three headers get an emoji, exactly as shown: 📌 Result, 🔍 Review this, 🪃 Returning to you. All other headers are text only. Put the content below the table as normal Markdown:
+
+| 📌 Result |
+|:---:|
+
+_one sentence_
+
+| Checks |
+|:---:|
+
+tests ✅/❌ · lint ✅/❌ · build ✅/❌
+
+| 🔍 Review this |
+|:---:|
+
+_1–3 file:line pointers, with the reason_
+
+| Assumptions I made |
+|:---:|
+
+_bullets, or "none"_
+
+| Noticed, not touched |
+|:---:|
+
+_bullets, or "none"_
+
+| 🪃 Returning to you |
+|:---:|
+
+_one decision, or "nothing"_
 
 ## Keep me in the loop on purpose (so my skills don't fade)
 - On design decisions, give me 2 options with one-line tradeoffs and let me choose. Don't just pick one silently.
