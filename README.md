@@ -25,13 +25,15 @@ The term comes from a 2026 study by Boston Consulting Group and UC Riverside, pu
 Every task ends with the same short handoff:
 
 ```
-Result: <one sentence>
+📌 Result: <one sentence>
 Checks: tests ✅/❌ · lint ✅/❌ · build ✅/❌
-Review this: <1–3 file:line pointers, with the reason>
+🔍 Review this: <1–3 file:line pointers, with the reason>
 Assumptions I made: <bullets, or "none">
 Noticed, not touched: <bullets, or "none">
-Needs from me: <one decision, or "nothing">
+🪃 Returning to you: <one decision, or "nothing">
 ```
+
+In the agent's reply, each header renders as a centered one-column table.
 
 ## Install
 
